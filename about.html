@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AOKA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+
+  <body class="text-gray-800 bg-stone-300">
+    <!-- HEADER -->
+    <header class="bg-white shadow-md">
+      <div
+        class="container mx-auto px-4 py-2 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <img
+          src="https://ptindonesiabakeryfamily.com/logo_aoka.png"
+          alt="AOKA Logo"
+          class="h-32 ml-0 md:ml-20 w-32"
+        />
+
+        <!-- NAV DESKTOP -->
+        <nav
+          class="hidden md:flex space-x-6 text-sm font-medium text-gray-700 mr-20"
+        >
+          <a href="index.html" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-home mr-2"></i> BERANDA
+          </a>
+          <a href="about.html" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-info-circle mr-2"></i> ABOUT US
+          </a>
+          <a
+            href="kategori.html"
+            class="flex items-center hover:text-orange-500"
+          >
+            <i class="fas fa-list mr-2"></i> KATEGORI
+          </a>
+          <a
+            href="contact.html"
+            class="flex items-center hover:text-orange-500"
+          >
+            <i class="fas fa-envelope mr-2"></i> CONTACT US
+          </a>
+          <a href="#" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-newspaper mr-2"></i> HARIAN NEWS
+          </a>
+        </nav>
+
+        <!-- HAMBURGER BUTTON (HP) -->
+        <button
+          onclick="toggleMenu()"
+          class="md:hidden text-gray-700 text-2xl focus:outline-none"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- MENU MOBILE -->
+      <div
+        id="mobileMenu"
+        class="hidden bg-white shadow-md md:hidden px-6 py-4 space-y-3"
+      >
+        <a href="index.html" class="block hover:text-orange-500">BERANDA</a>
+        <a href="about.html" class="block hover:text-orange-500">ABOUT US</a>
+        <a href="kategori.html" class="block hover:text-orange-500">KATEGORI</a>
+        <a href="contact.html" class="block hover:text-orange-500"
+          >CONTACT US</a
+        >
+        <a href="#" class="block hover:text-orange-500">HARIAN NEWS</a>
+      </div>
+    </header>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      }
+    </script>
+    <!-- MAIN CONTENT -->
+    <main class="container mx-auto px-4 py-10 max-w-4xl">
+      <h1 class="text-3xl md:text-4xl font-semibold mb-6">
+        Perkenalan Perusahaan Roti Aoka
+      </h1>
+      <p class="mb-10 text-lg">
+        Selamat datang di halaman Perkenalan Perusahaan Roti Aoka!
+      </p>
+
+      <!-- SECTIONS -->
+      <section id="sejarah" class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">Sejarah Kami</h2>
+        <p class="leading-relaxed">
+          Perusahaan Roti Aoka didirikan pada tahun 1995 dengan tujuan untuk
+          membawa roti berkualitas tinggi kepada masyarakat...
+        </p>
+      </section>
+
+      <section id="visi-misi" class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">Visi dan Misi</h2>
+
+        <h3 class="font-semibold mt-6 mb-2">Visi:</h3>
+        <p class="leading-relaxed pl-4 border-l-4 border-yellow-600">
+          Menjadi pemimpin dalam industri roti...
+        </p>
+
+        <h3 class="font-semibold mt-6 mb-2">Misi:</h3>
+        <p class="leading-relaxed pl-4 border-l-4 border-yellow-600">
+          Menyediakan produk roti terbaik...
+        </p>
+      </section>
+
+      <section id="nilai" class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">Nilai-Nilai Kami</h2>
+
+        <ul class="list-none space-y-3">
+          <li>
+            <span class="font-bold text-yellow-700">Kualitas:</span> Produk roti
+            terbaik...
+          </li>
+          <li>
+            <span class="font-bold text-yellow-700">Inovasi:</span> Terus
+            berinovasi...
+          </li>
+          <li>
+            <span class="font-bold text-yellow-700">Keberlanjutan:</span> Ramah
+            lingkungan...
+          </li>
+          <li>
+            <span class="font-bold text-yellow-700">Pelayanan:</span>
+            Profesional dan ramah.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-700 text-white pt-12">
+      <div class="container mx-auto px-4">
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-stone-600"
+        >
+          <!-- Tentang -->
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Tentang Kami</h4>
+            <p class="text-sm text-stone-300">hllloooo</p>
+          </div>
+
+          <!-- Links -->
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Link Cepat</h4>
+            <ul class="space-y-1 text-sm text-stone-300">
+              <li><a href="#" class="hover:text-white">Beranda</a></li>
+              <li><a href="#" class="hover:text-white">Tentang Kami</a></li>
+              <li><a href="#" class="hover:text-white">Produk</a></li>
+              <li><a href="#" class="hover:text-white">Kontak</a></li>
+              <li><a href="#" class="hover:text-white">Kabar & Berita</a></li>
+            </ul>
+
+            <div class="flex space-x-4 mt-6">
+              <a class="text-xl hover:text-red-400"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a class="text-xl hover:text-red-400"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a class="text-xl hover:text-red-400"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a class="text-xl hover:text-red-400"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Informasi Kontak</h4>
+            <ul class="space-y-3 text-sm text-stone-300">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mt-1 mr-3 text-red-400"></i>
+                Cikasungka, Kec. Cikancung, Kabupaten Bandung
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-phone mr-3 text-red-400"></i> (022) 794-1393
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-envelope mr-3 text-red-400"></i>
+                delicious@ptindonesiabakeryfamily.com
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-globe mr-3 text-red-400"></i>
+                https://ptindonesiabakeryfamily.com/
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center py-4 text-sm text-stone-400">
+          &copy; 2025 shiNaa pacar evandra dari jepang | bantu pacar | sekalian
+          belajar.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

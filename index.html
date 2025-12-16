@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aoka | Kategori</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/Gemini_Generated_Image_xtlhw4xtlhw4xtlh.png"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Konfigurasi warna kustom untuk Footer AOKA
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "aoka-dark": "#61564C", // Warna cokelat gelap dari footer AOKA
+              "aoka-red-product": "#991B1B", // Warna merah untuk judul produk
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="bg-white shadow-md">
+      <div
+        class="container mx-auto px-4 py-2 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <img
+          src="https://ptindonesiabakeryfamily.com/logo_aoka.png"
+          alt="AOKA Logo"
+          class="h-32 ml-0 md:ml-20 w-32"
+        />
+
+        <!-- NAV DESKTOP -->
+        <nav
+          class="hidden md:flex space-x-6 text-sm font-medium text-gray-700 mr-20"
+        >
+          <a href="index.html" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-home mr-2"></i> BERANDA
+          </a>
+          <a href="about.html" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-info-circle mr-2"></i> ABOUT US
+          </a>
+          <a
+            href="kategori.html"
+            class="flex items-center hover:text-orange-500"
+          >
+            <i class="fas fa-list mr-2"></i> KATEGORI
+          </a>
+          <a
+            href="contact.html"
+            class="flex items-center hover:text-orange-500"
+          >
+            <i class="fas fa-envelope mr-2"></i> CONTACT US
+          </a>
+          <a href="#" class="flex items-center hover:text-orange-500">
+            <i class="fas fa-newspaper mr-2"></i> HARIAN NEWS
+          </a>
+        </nav>
+
+        <!-- HAMBURGER BUTTON (HP) -->
+        <button
+          onclick="toggleMenu()"
+          class="md:hidden text-gray-700 text-2xl focus:outline-none"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- MENU MOBILE -->
+      <div
+        id="mobileMenu"
+        class="hidden bg-white shadow-md md:hidden px-6 py-4 space-y-3"
+      >
+        <a href="index.html" class="block hover:text-orange-500">BERANDA</a>
+        <a href="about.html" class="block hover:text-orange-500">ABOUT US</a>
+        <a href="kategori.html" class="block hover:text-orange-500">KATEGORI</a>
+        <a href="contact.html" class="block hover:text-orange-500"
+          >CONTACT US</a
+        >
+        <a href="#" class="block hover:text-orange-500">HARIAN NEWS</a>
+      </div>
+    </header>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      }
+    </script>
+
+    <div class="overflow-x-auto flex snap-x snap-mandatory">
+      <img
+        src="https://ptindonesiabakeryfamily.com/foto_banner/1731461823.png"
+        class="snap-center min-w-full"
+      />
+      <img
+        src="https://ptindonesiabakeryfamily.com/foto_banner/1724981200.png"
+        class="snap-center min-w-full"
+      />
+      <img
+        src="https://ptindonesiabakeryfamily.com/foto_banner/1750498400.png"
+        class="snap-center min-w-full"
+      />
+    </div>
+
+    <main class="bg-gray-100 py-12">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-normal text-gray-800 text-center mb-10">
+          Kategori Kami
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+            <div class="p-6 relative">
+              <h3
+                class="text-3xl font-serif text-aoka-red-product leading-none mb-1"
+              >
+                Kukis Momotaro
+              </h3>
+              <p class="text-lg text-gray-600 mb-4">Rasa Cokelat</p>
+              <img
+                src="https://ptindonesiabakeryfamily.com/images/products/1751081218.png"
+                alt="Kukis Momotaro"
+                class="w-full h-auto mt-2"
+              />
+              <div class="text-center mt-4">
+                <button
+                  class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition duration-300"
+                >
+                  Detail Produk
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+            <div class="p-6 relative">
+              <h3
+                class="text-3xl font-serif text-aoka-red-product leading-none mb-1"
+              >
+                Roti Panggang
+              </h3>
+              <p class="text-lg text-gray-600 mb-4">Rasa Stroberi</p>
+              <img
+                src="https://ptindonesiabakeryfamily.com/images/products/1751081847.png"
+                alt="Roti Panggang Stroberi"
+                class="w-full h-auto mt-2"
+              />
+
+              <div class="text-center mt-4">
+                <button
+                  class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition duration-300"
+                >
+                  Detail Produk
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+            <div class="p-6 relative">
+              <h3
+                class="text-3xl font-serif text-aoka-red-product leading-none mb-1"
+              >
+                Roti Gulung
+              </h3>
+              <p class="text-lg text-gray-600 mb-4">Rasa Keju</p>
+              <img
+                src="https://ptindonesiabakeryfamily.com/images/products/1751079578.png"
+                alt="Roti Gulung Keju"
+                class="w-full h-auto mt-2"
+              />
+
+              <div class="text-center mt-4">
+                <button
+                  class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition duration-300"
+                >
+                  Detail Produk
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-aoka-dark text-white pt-12">
+      <div class="container mx-auto px-4">
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-8 border-b border-stone-600 pb-10"
+        >
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Tentang Kami</h4>
+            <p class="text-sm text-stone-300">
+              Kami adalah perusahaan yang berkomitmen untuk memberikan layanan
+              terbaik dalam industri kami. Temukan lebih banyak tentang kami dan
+              apa yang kami tawarkan.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Link Cepat</h4>
+            <ul class="space-y-1 text-sm text-stone-300">
+              <li><a href="#" class="hover:text-white">Beranda</a></li>
+              <li><a href="#" class="hover:text-white">Tentang Kami</a></li>
+              <li><a href="#" class="hover:text-white">Produk</a></li>
+              <li><a href="#" class="hover:text-white">Kontak</a></li>
+              <li><a href="#" class="hover:text-white">Kabar & Berita</a></li>
+            </ul>
+            <div class="flex space-x-4 mt-6">
+              <a href="#" class="text-xl hover:text-red-400">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="text-xl hover:text-red-400">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="text-xl hover:text-red-400">
+                <i class="fab fa-youtube"></i>
+              </a>
+              <a href="#" class="text-xl hover:text-red-400">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-semibold mb-4">Informasi Kontak</h4>
+            <ul class="space-y-3 text-sm text-stone-300">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mt-1 mr-3 text-red-400"></i>
+                Cikasungka, Kec. Cikancung, Kabupaten Bandung, Jawa Barat 40386
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-phone mr-3 text-red-400"></i>
+                (022) 794-1393
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-envelope mr-3 text-red-400"></i>
+                delicious@ptindonesiabakeryfamily.com
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-globe mr-3 text-red-400"></i>
+                https://ptindonesiabakeryfamily.com/
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center py-4 text-sm text-stone-400">
+          &copy; 2025 evandra dari HSI purworejo | tugas slicing.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
